@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: observability-stack
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: prometheus,health,metrics
+
+  metrics:
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
